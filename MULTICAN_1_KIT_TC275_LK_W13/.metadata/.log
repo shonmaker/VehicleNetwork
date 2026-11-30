@@ -626,3 +626,27 @@ Caused by: java.nio.channels.UnresolvedAddressException
 
 !ENTRY org.eclipse.cdt.core 1 0 2026-11-30 09:26:55.826
 !MESSAGE Indexed 'MULTICAN_1_KIT_TC275_LK' (72 sources, 435 headers) in 14.3 sec: 93,055 declarations; 70,345 references; 6 unresolved inclusions; 13,441 syntax errors; 1,577 unresolved names (0.96%)
+
+!ENTRY com.rt.hightec.tcf.agent.launcher 4 4 2026-11-30 09:27:58.563
+!MESSAGE BuildMonitor: Listener registered for build events.
+
+!ENTRY com.infineon.aurix.buildsystem 1 0 2026-11-30 09:27:59.730
+!MESSAGE Boosting configuration Debug of project MULTICAN_1_KIT_TC275_LK boosted in 1087 milliseconds. (full boost)
+
+!ENTRY com.rt.hightec.tcf.agent.launcher 4 4 2026-11-30 09:28:04.898
+!MESSAGE Build completed for project: MULTICAN_1_KIT_TC275_LK. Success status: true
+
+!ENTRY com.rt.hightec.tcf.agent.launcher 4 4 2026-11-30 09:28:04.906
+!MESSAGE ex reged: org.eclipse.core.internal.registry.ExtensionRegistry@71af3928
+
+!ENTRY com.rt.hightec.tcf.agent.launcher 4 4 2026-11-30 09:28:04.908
+!MESSAGE Trying to locate lsmcdd in bundle 39, res/lsmcdd.exe
+
+!ENTRY com.rt.hightec.tcf.agent.launcher 4 4 2026-11-30 09:28:04.909
+!MESSAGE Trying to start debugger from /C:/Infineon/AURIX-Studio-1.10.40/plugins/com.rt.hightec.tcf.agent.launcher_1.0.63/res/lsmcdd.exe
+
+!ENTRY com.rt.hightec.tcf.agent.launcher 4 4 2026-11-30 09:28:05.074
+!MESSAGE lsmcdd done with command: [/C:/Infineon/AURIX-Studio-1.10.40/plugins/com.rt.hightec.tcf.agent.launcher_1.0.63/res/lsmcdd.exe]
+
+!ENTRY com.rt.hightec.tcf.agent.launcher 4 4 2026-11-30 09:28:05.075
+!MESSAGE DAS JDS AURIX LITE KIT V1.1 LK7Q707O is not conncted when start debug
